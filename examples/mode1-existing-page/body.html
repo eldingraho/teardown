@@ -1,0 +1,26 @@
+<header class="site-nav">
+  <div class="brand">ACME Hardware Docs</div>
+  <div class="tag">Mode 1 · Drop-in Exploder on an Existing Page</div>
+</header>
+
+<main class="page">
+  <section class="copy">
+    <h1>Model-14 Valve Assembly</h1>
+    <p>
+      This simulates an existing product or documentation webpage that already owns its layout,
+      styles, Three.js renderer, and <code>OrbitControls</code>. The teardown exploder attaches
+      directly to the scene's 3D root without altering page chrome.
+    </p>
+    <ul>
+      <li>Drop any local <code>.glb</code> file onto the 3D viewport to test auto-discovery.</li>
+      <li>Use the floating Shadow-DOM bar to explode, X-ray, section-cut, or isolate parts.</li>
+      <li>Orbit and zoom continue to be handled by the host page's own <code>OrbitControls</code>.</li>
+    </ul>
+  </section>
+
+  <section class="viewer-card">
+    <div id="viewer" class="viewer-box">
+      <canvas id="host-canvas"></canvas>
+    </div>
+  </section>
+</main>

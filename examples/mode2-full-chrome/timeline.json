@@ -1,0 +1,12 @@
+{
+  "duration": 18,
+  "fps": 60,
+  "beats": [
+    {"t": 0.0, "name": "hero-assembled"},
+    {"t": 3.0, "name": "explode-open"},
+    {"t": 6.8, "name": "side-axial"},
+    {"t": 10.2, "name": "isolate-planets"},
+    {"t": 13.4, "name": "section-cut"},
+    {"t": 16.0, "name": "reassemble"}
+  ]
+}

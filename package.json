@@ -1,0 +1,40 @@
+{
+  "name": "teardown",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Platform-agnostic agent skill and Three.js toolkit for exploding GLB/Three.js models in existing webpages or building full standalone 3D teardown simulators.",
+  "license": "MIT",
+  "exports": {
+    ".": "./lib/index.js",
+    "./exploder": "./lib/exploder.js",
+    "./controls": "./lib/controls.js",
+    "./studio": "./lib/studio.js",
+    "./chrome": "./lib/chrome.js",
+    "./warm": "./lib/warm.js",
+    "./glb": "./lib/glb.js"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "three": ">=0.160.0"
+  },
+  "peerDependenciesMeta": {
+    "three": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource/jetbrains-mono": "^5.2.0",
+    "esbuild": "^0.25.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
